@@ -10,7 +10,7 @@ Here you will find official documentation about the Minecraft mod.
 - Music Disc
 
 ## 🎵 Collectables
-- Collectable Discs
+- [Collectable Discs](https://github.com/northwesttrees-gaming/DiscsNTunez/wiki/Collectable-Discs)
 
 ## ▶️ Tutorials
 - Guide for 1.0.0
