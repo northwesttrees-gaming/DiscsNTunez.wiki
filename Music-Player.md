@@ -1,5 +1,5 @@
 # Overview
-The Music Player is a block that can play [Music Discs]().  
+The Music Player is a block that can play [Music Discs](https://github.com/northwesttrees-gaming/DiscsNTunez/wiki/Music-Disc).  
 The block uses the [/playsound](https://minecraft.wiki/w/Commands/playsound) command to play the stored data to the discs.
 
 # Crafting
