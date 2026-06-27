@@ -10,6 +10,6 @@ The UI can be opened one of two ways. You can use a [Creative Music Maker](https
 If you go with the latter part you can use a [Simple Monitor](https://github.com/northwesttrees-gaming/CCTVCraft-5/wiki/Simple-Monitor) to create Music Discs from Empty Discs using the Disc Drive or edit existing Music Discs.
 
 # Using The GUI
-<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/bafa2f70-7a89-4819-8d5f-4aa41d77a925" />
+<img width="1920" alt="image" src="https://github.com/user-attachments/assets/bafa2f70-7a89-4819-8d5f-4aa41d77a925" />
 
 ## 
