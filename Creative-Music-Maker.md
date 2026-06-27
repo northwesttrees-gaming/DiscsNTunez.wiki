@@ -8,7 +8,7 @@ Editing the disc is not possible via this block unlike monitors in CCTVCraft, yo
 When the block is added to the world a empty disc will be added to the blocks inventory slot, When you save the page it will convert it into a music disc.
 
 ## Breaking
-When broken without saving any pages it will drop an [Empty Disc](). IF you save a page then it will drop a [Music Disc]() with your stored data to that disc.
+When broken without saving any pages it will drop an [Empty Disc](https://github.com/northwesttrees-gaming/DiscsNTunez/wiki/Empty-Disc). IF you save a page then it will drop a [Music Disc](https://github.com/northwesttrees-gaming/DiscsNTunez/wiki/Music-Disc) with your stored data to that disc.
 
 ## Obtaining
 The only way to obtain this block is in creative using the mod tab or using the [/give](https://minecraft.wiki/w/Commands/give) command, [/setblock](https://minecraft.wiki/w/Commands/setblock) command, or [/fill](https://minecraft.wiki/w/Commands/fill) command.
