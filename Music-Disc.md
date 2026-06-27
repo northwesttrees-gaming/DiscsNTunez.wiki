@@ -10,7 +10,7 @@ It's possible to come across structures and features in the game that contains m
 See our [Collectable Discs](https://github.com/northwesttrees-gaming/DiscsNTunez/wiki/Collectable-Discs) page for more information.
 
 # Usage
-Music Discs can be created from CCTVCraft Simple Monitor [Music App](), or by using the [Creative Music Maker]() block.  
+Music Discs can be created from CCTVCraft Simple Monitor [Music App](https://github.com/northwesttrees-gaming/DiscsNTunez/wiki/Music-App), or by using the [Creative Music Maker](https://github.com/northwesttrees-gaming/DiscsNTunez/wiki/Creative-Music-Maker) block.  
   
 When a page is saved the disc will change from an Empty Disc to a Music Disc and store all the page data as item NBT Data.  
   
