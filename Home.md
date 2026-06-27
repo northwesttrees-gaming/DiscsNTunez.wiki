@@ -2,7 +2,7 @@
 Here you will find official documentation about the Minecraft mod.
 
 ## 🧱 Blocks
-- Creative Music Maker
+- [Creative Music Maker](https://github.com/northwesttrees-gaming/DiscsNTunez/wiki/Creative-Music-Maker)
 - [Music Player](https://github.com/northwesttrees-gaming/DiscsNTunez/wiki/Music-Player)
 
 ## 📀 Items
