@@ -10,8 +10,7 @@ Here you will find official documentation about the Minecraft mod.
 - Music Disc
 
 ## 🎵 Collectables
-- Dark Step Disc
-- Rainy Nights Disc
+- Collectable Discs
 
 ## ▶️ Tutorials
 - Guide for 1.0.0
